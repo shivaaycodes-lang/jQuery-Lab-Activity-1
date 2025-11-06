@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Part7 with Dynamic Themes & Background</title>
+
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <!-- Fancy fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body, .ui-page {
+            background: url("image world7.jpeg") no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .ui-content {
+            background: rgba(255, 255, 255, 0.75);
+            border-radius: 20px;
+            padding: 25px;
+            margin: 20px;
+        }
+
+        h1, h3 {
+            font-family: 'Great Vibes', cursive;
+            color: #800000;
+        }
+
+        p, a {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+        }
+
+        .ui-btn {
+            background: rgba(255, 0, 77, 0.8) !important;
+            color: white !important;
+            border-radius: 25px !important;
+            text-shadow: none !important;
+            margin-top: 10px;
+        }
+
+        .ui-btn:hover {
+            background: rgba(255, 0, 77, 1) !important;
+            transform: scale(1.05);
+        }
+
+        .ui-footer {
+            background: rgba(128, 0, 32, 0.7) !important;
+            color: white !important;
+            text-shadow: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Home Page -->
+    <div data-role="page" id="home">
+
+        <div data-role="header" data-theme="b">
+            <h1>Home Page 🏠 (Icons & Themes)</h1>
+        </div>
+
+        <div data-role="content">
+            <h3>Change Page Theme</h3>
+            <a href="#" id="themeA" class="ui-btn ui-btn-inline">Theme A (Light)</a>
+            <a href="#" id="themeB" class="ui-btn ui-btn-inline">Theme B (Dark)</a>
+            
+            <hr>
+
+            <h3>Buttons with Icons</h3>
+            <a href="#" class="ui-btn ui-btn-inline ui-btn-icon-left ui-icon-shop ui-corner-all">
+                Shop Now
+            </a>
+            <a href="#" class="ui-btn ui-btn-inline ui-btn-icon-right ui-icon-video" data-theme="b">
+                Watch Video
+            </a>
+            <a href="#about" class="ui-btn ui-btn-inline ui-btn-icon-top ui-icon-user">
+                User Profile
+            </a>
+        </div>
+
+        <div data-role="footer" data-position="fixed" data-theme="b">
+            <h4>Fixed Footer for Home</h4>
+        </div>
+    </div> 
+
+    <!-- About Page -->
+    <div data-role="page" id="about">
+
+        <div data-role="header" data-theme="b">
+            <h1>About Us ℹ️</h1>
+        </div>
+
+        <div data-role="content">
+            <p> About user Profile.</p>
+            <p><a href="#home" class="ui-btn ui-btn-inline">Back to Home</a></p>
+        </div>
+
+        <div data-role="footer" data-position="fixed" data-theme="b">
+            <h4>Fixed Footer for About</h4>
+        </div>
+    </div>
+
+    <!-- Script to change theme dynamically -->
+    <script>
+        $(document).ready(function() {
+            $("#themeA").click(function() {
+                $("#home").find(".ui-header, .ui-footer").attr("data-theme", "a").removeClass("ui-bar-b").addClass("ui-bar-a");
+            });
+            $("#themeB").click(function() {
+                $("#home").find(".ui-header, .ui-footer").attr("data-theme", "b").removeClass("ui-bar-a").addClass("ui-bar-b");
+            });
+        });
+    </script>
+
+</body>
+</html>

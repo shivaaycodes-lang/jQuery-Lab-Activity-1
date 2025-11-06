@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Part8 with Background Image</title>
+
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <!-- Fancy fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Full page background */
+        body, .ui-page {
+            background: url("image world8.jpeg") no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        /* Translucent content for readability */
+        .ui-content {
+            background: rgba(255, 255, 255, 0.75);
+            border-radius: 20px;
+            padding: 25px;
+            margin: 20px;
+        }
+
+        h1, h3 {
+            font-family: 'Great Vibes', cursive;
+            color: #800000;
+        }
+
+        p, li, a {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+        }
+
+        .ui-footer {
+            background: rgba(128, 0, 32, 0.7) !important;
+            color: white !important;
+            text-shadow: none;
+        }
+
+        /* Optional: make list items more visible on background */
+        .ui-listview li a {
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Home Page -->
+    <div data-role="page" id="home">
+
+        <div data-role="header" data-theme="b">
+            <h1>Home Page 🏠 (Listview Demo)</h1>
+        </div>
+
+        <div data-role="content">
+            <h3>Read-Only Listview (Inset)</h3>
+            <ul data-role="listview" data-inset="true">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <hr>
+
+            <h3>Clickable Listview with Filter</h3>
+            <ul data-role="listview" 
+                data-filter="true" 
+                data-filter-placeholder="Search it, get it..."
+                data-filter-reveal="true"
+                data-inset="true">
+
+                <li><a href="#home" data-icon="home">Home Page</a></li>
+                <li><a href="#about">About Page</a></li>
+                <li><a href="#">Products (P)</a></li>
+                <li><a href="#">Services (S)</a></li>
+                <li><a href="#">Contact (C)</a></li>
+            </ul>
+        </div>
+
+        <div data-role="footer" data-position="fixed" data-theme="b">
+            <h4>Fixed Footer for Home (Theme B)</h4>
+        </div>
+    </div> 
+
+    <!-- About Page -->
+    <div data-role="page" id="about">
+
+        <div data-role="header">
+            <h1>About Us ℹ️ (Default Header)</h1>
+        </div>
+
+        <div data-role="content">
+            <p>This is the content for the About Page.</p>
+            <p><a href="#home" class="ui-btn ui-btn-inline">Go Back to Home</a></p>
+        </div>
+
+        <div data-role="footer" data-position="fixed">
+            <h4>Fixed Footer for About</h4>
+        </div>
+    </div>
+
+</body>
+</html>

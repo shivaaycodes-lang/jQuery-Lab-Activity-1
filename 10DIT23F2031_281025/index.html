@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Page App</title>
+
+<!-- jQuery Mobile -->
+<link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+<script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+<script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+body, .ui-page {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+/* Each Page Background */
+#page1 { background: url('image world.jpg') no-repeat center center; background-size: cover; }
+#page2 { background: url('image world2.jpeg') no-repeat center center; background-size: cover; }
+#page3 { background: url('image world3.jpeg') no-repeat center center; background-size: cover; }
+#page4 { background: url('image world4.jpeg') no-repeat center center; background-size: cover; }
+#page5 { background: url('image world5.jpeg') no-repeat center center; background-size: cover; }
+#page6 { background: url('image world6.jpeg') no-repeat center center; background-size: cover; }
+#page7 { background: url('image world7.jpeg') no-repeat center center; background-size: cover; }
+#page8 { background: url('image world8.jpeg') no-repeat center center; background-size: cover; }
+#page9 { background: url('image world9.jpeg') no-repeat center center; background-size: cover; }
+
+/* Transparent headers and footers to see bg */
+.ui-header, .ui-footer {
+    text-align: center;
+    background: rgba(255,255,255,0.7);
+}
+
+/* Buttons */
+.next-btn, .prev-btn {
+    margin: 10px 5px;
+}
+
+/* Animations (jQuery Mobile transitions) */
+.ui-page { transition: transform 0.5s ease; }
+</style>
+</head>
+<body>
+
+<!-- ================== Page 1 ================== -->
+<div data-role="page" id="page1">
+  <div data-role="header"><h1>Keşfetme Zamanı!</h1></div>
+  <div data-role="content" style="text-align:center;">
+    <p class="tagline" style="font-family:'Great Vibes', cursive; font-size:2em;">Future Web Designer 💻✨</p>
+    <a href="#page2" class="ui-btn next-btn" data-transition="slide">Next →</a>
+  </div>
+  <div data-role="footer"><h4>&copy; Oston Code Cypher 2025</h4></div>
+</div>
+
+<!-- ================== Page 2 ================== -->
+<div data-role="page" id="page2">
+  <div data-role="header"><h1>Golden Glow</h1></div>
+  <div data-role="content">
+    <h4>Homepage</h4>
+    <p>🌟 Welcome to <b>Golden Glow</b> — where creativity meets technology!</p>
+    <a href="#page1" class="ui-btn prev-btn" data-transition="slide" data-direction="reverse">← Previous</a>
+    <a href="#page3" class="ui-btn next-btn" data-transition="slide">Next →</a>
+  </div>
+  <div data-role="footer"><h4>&copy; Oston Code Cypher 2025</h4></div>
+</div>
+
+<!-- ================== Page 3 ================== -->
+<div data-role="page" id="page3">
+  <div data-role="header"><h1>💖 Love Page</h1></div>
+  <div data-role="content">
+    <p>💕 Welcome to a place where hearts connect and stories begin.</p>
+    <a href="#page2" class="ui-btn prev-btn" data-transition="slide" data-direction="reverse">← Previous</a>
+    <a href="#page4" class="ui-btn next-btn" data-transition="slide">Next →</a>
+  </div>
+  <div data-role="footer"><h4>With ❤️ and Warmth</h4></div>
+</div>
+
+<!-- ================== Page 4 ================== -->
+<div data-role="page" id="page4">
+  <div data-role="header"><h1>Home 🏠</h1></div>
+  <div data-role="content">
+    <h2>Welcome!</h2>
+    <p>AI world!! Everyone should know how beautiful coding life is.</p>
+    <a href="#page3" class="ui-btn prev-btn" data-transition="slide" data-direction="reverse">← Previous</a>
+    <a href="#page5" class="ui-btn next-btn" data-transition="slide">Next →</a>
+  </div>
+  <div data-role="footer"><h4>Home Footer</h4></div>
+</div>
+
+<!-- ================== Page 5 ================== -->
+<div data-role="page" id="page5">
+  <div data-role="header"><h1>Home Page 🏠</h1></div>
+  <div data-role="content">
+    <h2>Welcome!</h2>
+    <p>This is not just about coding but how we explore.</p>
+    <a href="#page4" class="ui-btn prev-btn" data-transition="slide" data-direction="reverse">← Previous</a>
+    <a href="#page6" class="ui-btn next-btn" data-transition="slide">Next →</a>
+  </div>
+  <div data-role="footer"><h4>Home Footer</h4></div>
+</div>
+
+<!-- ================== Page 6 ================== -->
+<div data-role="page" id="page6">
+  <div data-role="header"><h1>Home Page 🏠</h1></div>
+  <div data-role="content">
+    <h3>Button Styles</h3>
+    <a href="#" class="ui-btn">Full-Width Block Button</a>
+    <a href="#" class="ui-btn ui-corner-all">Button with Corners</a>
+    <a href="#" class="ui-btn ui-mini">Mini Button</a>
+    <a href="#page5" class="ui-btn prev-btn" data-transition="slide" data-direction="reverse">← Previous</a>
+    <a href="#page7" class="ui-btn next-btn" data-transition="slide">Next →</a>
+  </div>
+  <div data-role="footer"><h4>Fixed Footer for Home</h4></div>
+</div>
+
+<!-- ================== Page 7 ================== -->
+<div data-role="page" id="page7">
+  <div data-role="header"><h1>Home Page 🏠 (Icons & Themes)</h1></div>
+  <div data-role="content">
+    <h3>Buttons with Icons</h3>
+    <a href="#" class="ui-btn ui-btn-inline ui-btn-icon-left ui-icon-shop ui-corner-all">Shop Now</a>
+    <a href="#" class="ui-btn ui-btn-inline ui-btn-icon-right ui-icon-video">Watch Video</a>
+    <a href="#page6" class="ui-btn prev-btn" data-transition="slide" data-direction="reverse">← Previous</a>
+    <a href="#page8" class="ui-btn next-btn" data-transition="slide">Next →</a>
+  </div>
+  <div data-role="footer"><h4>Fixed Footer for Home</h4></div>
+</div>
+
+<!-- ================== Page 8 ================== -->
+<div data-role="page" id="page8">
+  <div data-role="header"><h1>Home Page 🏠 (Listview Demo)</h1></div>
+  <div data-role="content">
+    <h3>Read-Only Listview (Inset)</h3>
+    <ul data-role="listview" data-inset="true">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+    <a href="#page7" class="ui-btn prev-btn" data-transition="slide" data-direction="reverse">← Previous</a>
+    <a href="#page9" class="ui-btn next-btn" data-transition="slide">Next →</a>
+  </div>
+  <div data-role="footer"><h4>Fixed Footer for Home (Theme B)</h4></div>
+</div>
+
+<!-- ================== Page 9 ================== -->
+<div data-role="page" id="page9">
+  <div data-role="header"><h1>Home Page 🏠 (Transitions)</h1></div>
+  <div data-role="content">
+    <h3>Transition Demos</h3>
+    <ul data-role="listview" data-inset="true">
+      <li><a href="#page1" data-transition="slide">Back to Page 1</a></li>
+    </ul>
+    <a href="#page8" class="ui-btn prev-btn" data-transition="slide" data-direction="reverse">← Previous</a>
+  </div>
+  <div data-role="footer"><h4>Fixed Footer</h4></div>
+</div>
+
+</body>
+</html>

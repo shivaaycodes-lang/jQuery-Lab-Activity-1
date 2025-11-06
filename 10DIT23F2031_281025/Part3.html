@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Page 💖</title>
+
+  <!-- jQuery Mobile -->
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+  <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+  <!-- Fancy Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Parisienne&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* 💞 Background setup */
+    body, html, .ui-page, .ui-content {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background: url("image world3.jpeg") center/cover no-repeat fixed;
+      background-size: cover;
+      overflow: hidden;
+      font-family: 'Poppins', sans-serif;
+      color: #660033;
+      position: relative;
+    }
+
+    /* Soft pink overlay for elegance */
+    body::after {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 240, 245, 0.4);
+      z-index: 1;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: fixed;
+      color: #ff4da6;
+      font-size: 20px;
+      animation: floatHearts 6s linear infinite;
+      opacity: 0.8;
+      z-index: 2;
+    }
+
+    @keyframes floatHearts {
+      0% { transform: translateY(100vh) scale(0.5); opacity: 1; }
+      100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+    }
+
+    /* ❤️ Content box – moved to the right */
+    .overlay {
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 25px;
+      padding: 25px;
+      width: 40%;
+      float: right;
+      margin: 50px 40px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(6px);
+      position: relative;
+      z-index: 3;
+      text-align: center;
+      animation: fadeInRight 1.5s ease;
+    }
+
+    @keyframes fadeInRight {
+      0% { opacity: 0; transform: translateX(60px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+
+    /* 💕 Fancy Text */
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      color: #b30059;
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-family: 'Parisienne', cursive;
+      font-size: 1.4em;
+      color: #802040;
+      line-height: 1.6;
+    }
+
+    /* ✨ Buttons */
+    .ui-btn {
+      background: linear-gradient(45deg, #ff4da6, #ff1a75) !important;
+      color: white !important;
+      border-radius: 25px !important;
+      font-weight: bold;
+      text-shadow: none !important;
+      box-shadow: 0 4px 12px rgba(255, 26, 117, 0.5);
+      transition: all 0.3s ease;
+    }
+
+    .ui-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 18px rgba(255, 26, 117, 0.7);
+    }
+
+    .ui-footer {
+      background: rgba(255, 105, 180, 0.8);
+      color: white;
+      text-shadow: none;
+      border: none;
+      position: relative;
+      z-index: 3;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating Hearts Animation -->
+  <script>
+    const heartColors = ["#ff1a75", "#ff4da6", "#ff80bf", "#ff99cc"];
+    for (let i = 0; i < 25; i++) {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.textContent = "❤️";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+      heart.style.fontSize = (16 + Math.random() * 20) + "px";
+      heart.style.color = heartColors[Math.floor(Math.random() * heartColors.length)];
+      document.body.appendChild(heart);
+    }
+  </script>
+
+  <!-- 🏠 Home Page -->
+  <div data-role="page" id="home">
+    <div data-role="header">
+      <h1>💖 Love Page</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+      <div class="overlay">
+        <p>💕 Welcome to a place where hearts connect and stories begin.</p>
+        <p>🌹 Let love be the rhythm that makes every heartbeat brighter.</p>
+        <a href="#about" class="ui-btn ui-shadow ui-corner-all ui-btn-b">Go to About Love 💌</a>
+      </div>
+    </div>
+
+    <div data-role="footer" data-position="fixed">
+      <h4>With ❤️ and Warmth</h4>
+    </div>
+  </div>
+
+  <!-- 💌 About Page -->
+  <div data-role="page" id="about">
+    <div data-role="header">
+      <h1>About Love</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+      <div class="overlay">
+        <p>💞 Love is the magic that turns ordinary moments into unforgettable memories.</p>
+        <p>✨ When two souls connect, the universe smiles a little brighter.</p>
+        <a href="#home" class="ui-btn ui-shadow ui-corner-all ui-btn-b">Back to Home 💕</a>
+      </div>
+    </div>
+
+    <div data-role="footer" data-position="fixed">
+      <h4>Forever in Love</h4>
+    </div>
+  </div>
+
+</body>
+</html>

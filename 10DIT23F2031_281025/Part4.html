@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>jQuery Mobile Part4 with Background</title>
+
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <!-- Fancy fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Full page background */
+        body, .ui-page {
+            background: url("image world4.jpeg") no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        /* Translucent content box for readability */
+        .ui-content {
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 20px;
+            padding: 25px;
+            margin: 20px;
+        }
+
+        /* Fancy font for headers */
+        h1, h2 {
+            font-family: 'Great Vibes', cursive;
+            color: #800000;
+        }
+
+        p {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Footer style */
+        .ui-footer {
+            background: rgba(128, 0, 32, 0.7) !important;
+            color: white !important;
+            text-shadow: none;
+        }
+
+        /* Buttons style */
+        .ui-btn {
+            background: rgba(255, 0, 77, 0.8) !important;
+            color: white !important;
+            border-radius: 25px !important;
+            text-shadow: none !important;
+            margin-top: 10px;
+        }
+
+        .ui-btn:hover {
+            background: rgba(255, 0, 77, 1) !important;
+            transform: scale(1.05);
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- 🏠 Home Page -->
+    <div data-role="page" id="home">
+
+        <div data-role="header">
+            <h1>Home 🏠</h1>
+        </div>
+
+        <div data-role="content">
+            <h2>Welcome!</h2>
+            <p> Ai world!! everyone should know how beautiful is codding life.</p>
+            <p><a href="#about" class="ui-btn ui-btn-inline">Go to About Page</a></p>
+        </div>
+
+        <div data-role="footer" data-position="fixed">
+            <h4>Home Footer</h4>
+        </div>
+    </div> 
+
+    <!-- ℹ️ About Page -->
+    <div data-role="page" id="about">
+
+        <div data-role="header">
+            <h1>About Me ℹ️</h1>
+        </div>
+
+        <div data-role="content">
+            <h2>My Coding Journey</h2>
+            <p>
+                💻 <b>Learning to Code: A Journey of Growth</b><br>
+                Coding is more than writing lines; it’s a way to solve problems, create ideas, and bring imagination to life. Each error teaches patience, every project builds confidence, and every breakthrough shows the power of persistence.  
+                <br><br>
+                For students, learning coding opens doors to innovation, creativity, and opportunities in a digital world. Embrace the struggle, explore fearlessly, and remember: every great programmer started exactly where you are today.
+            </p>
+            <p><a href="#home" class="ui-btn ui-btn-inline">Back to Home</a></p>
+        </div>
+
+        <div data-role="footer" data-position="fixed">
+            <h4>About Footer</h4>
+        </div>
+    </div>
+
+</body>
+</html>
